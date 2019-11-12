@@ -4,20 +4,20 @@
 
 2. Install Ionic and Cordova Run the commands:
 
-  1. npm install -g ionic
+  `npm install -g ionic`
      
-  2. npm install -g cordova
+  `npm install -g cordova`
 
 3.Clone the github repo Branch using the command 
 
-git clone --branch firstIterationRefactor https://github.com/soft-eng-practicum/STaRS.git
+`git clone --branch firstIterationRefactor https://github.com/soft-eng-practicum/STaRS.git`
 
 4.Run the command
 
- npm i
+ `npm i`
 
 5. Run the command 
 
-Ionic serve
+`ionic serve`
 
 The application should then launch in a browser window using localhost:8100
