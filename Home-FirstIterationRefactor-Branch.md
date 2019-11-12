@@ -1,8 +1,9 @@
 Welcome to the STaRS wiki!
 
 This is where you will find any and everything you wanted to know about the StaRs Judging application!
+Here is some general information on the project.
 
-##The Team
+## The Team
 
 * **Team Polaris** - Fall 2019
 
@@ -10,10 +11,6 @@ This is where you will find any and everything you wanted to know about the StaR
 2. **Juan Linares** : *Lead Programmer & Testing Lead* :ghost:
 3. **Andrew Plourde** : *Documentation Lead & Data Modeler* :thought_balloon:
 4. **Jacob Weekley**: *UI/UX Designer & Lead Programmer* :ice_hockey:
-
-
-
-
 
 
 ## License Information
