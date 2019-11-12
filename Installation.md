@@ -2,7 +2,8 @@
 
 1. `npm` is required to install packages and run the app
 
-2. Install Ionic and Cordova Run the commands:
+2. Install Ionic and Cordova
+ Run the commands:
 
   `npm install -g ionic`
      
