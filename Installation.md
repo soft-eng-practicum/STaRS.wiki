@@ -1,9 +1,12 @@
 ## Installation
 
 1. `npm` is required to install packages and run the app
-2. Install Ionic and Cordova
-       1. `npm install -g ionic`
-       2. `npm install -g cordova`
+
+2. Install Ionic and Cordova Run the commands:
+
+  1. npm install -g ionic
+     
+  2. npm install -g cordova
 
 3.Clone the github repo Branch using the command 
 
