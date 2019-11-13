@@ -9,7 +9,7 @@
      
   `npm install -g cordova`
 
-3.Clone the github repo Branch using the command 
+3. Clone the github repo Branch using the command 
 
   `git clone --branch firstIterationRefactor https://github.com/soft-eng-practicum/STaRS.git`
 
