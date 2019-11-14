@@ -17,8 +17,13 @@
 
   `npm i`
 
+
 5. Run the command 
 
-  `ionic serve`
+  `npm audit fix`
+
+6. Run the command
+
+`ionic serve`
 
 The application should then launch in a browser window using localhost:8100
