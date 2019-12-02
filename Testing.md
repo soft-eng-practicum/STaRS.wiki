@@ -17,3 +17,8 @@ Allows spawning browsers and running Jasmine tests from the command line.
 ### Testing Schedule
 
 Testing occurs every one to two weeks. Or once a major change has been implemented.
+
+
+### Current Code Coverage
+
+![CodeCoverage](https://github.com/soft-eng-practicum/STaRS/blob/firstIterationRefactor/Images/code_coverage.png)
